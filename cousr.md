@@ -27,4 +27,17 @@ string nom ="Ulysse";
 
 ## Créer des fonctions
 ```
-
+// privée
+ function _createZombie(string memory _name, uint _dna) private {
+        zombies.push(Zombie(_name, _dna));
+    }
+// publique 
+function createZombie(string memory _name, uint _dna) public {
+        zombies.push(Zombie(_name, _dna));
+    }
+// publique lecture seule
+function sayHello() public view returns (string memory) {}
+// fonction indépendante 
+function _multiply(uint a, uint b) private pure returns (uint) {
+  return a * b;
+}
